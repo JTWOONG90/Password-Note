@@ -1,9 +1,9 @@
 // Cooperative manual release selection; NOT a security boundary against a malicious service worker.
-const VERSION='1.0.0', CACHE='password-note-v'+VERSION, SHELL='index.html?v=100';
+const VERSION='1.0.2', CACHE='password-note-v'+VERSION, SHELL='index.html?v=102';
 const FILES={
-  "index.html?v=100": "95c2c2c7fb5c427be713ae749ada0367a66758e1de7adb70ee1d83777757ca4b",
-  "style.css?v=100": "f7c3dde92530858faa1a592e582d3579fd305c577559b2a92a08840aa2d91150",
-  "app.js?v=100": "67b67ccf521a22945be8c9ff573a989d9bd8686ea05dede850819e7a414b8ac4",
+  "index.html?v=102": "a0b3866b594efa4b1fa208b5297733d27625af860826dc5e2f40be02d07ffa19",
+  "style.css?v=102": "9bde4c6472d0bde1515fa7f0d76507ae81c95861364480287c179de9226f2e51",
+  "app.js?v=102": "7df766972cb7d839d66e74cdeaf01641e3a8203d2068e168564b8941977b3bf4",
   "manifest.webmanifest": "e01c83ea938fc82a71f79e6372d07af734ef557c7bb82305c9bf557b8b615d89",
   "icon-192.png": "9cefffd26393c134b22a6ca017e68fb7b425ed3c83973960137c3c4f6eb9065f",
   "icon-512.png": "926efa094842f3763068ca7bda172c5d4b64416cdc2bbf3a0def727a194a7aa4"
