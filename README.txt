@@ -1,4 +1,4 @@
-Password Note v0.1.1 — 테스트용 PWA
+Password Note v0.1.3 — 테스트용 PWA
 
 GitHub Pages 배포: 기존 MyVault가 아닌 별도 신규 공개 Repository(password-note)를 생성합니다. ZIP 내부 파일들을 저장소 루트에 업로드하고 Settings > Pages > Deploy from a branch > main / (root) > Save. 게시 URL을 iPhone Safari에서 열고 공유 > 홈 화면에 추가합니다. 홈 화면 앱에서 처음 보관함을 생성하세요. 무료 Pages의 코드는 공개됩니다. 실제 데이터나 백업, 키를 업로드하지 마세요. 같은 github.io 호스트의 다른 Pages 사이트와 브라우저 origin을 공유할 수 있으므로 별도 전용 GitHub 계정/호스트를 권장합니다. 저장소 계정 보호(2단계 인증) 필수. 호스팅 코드가 변경되면 악성 코드가 암호화 해제 후 데이터를 읽을 수 있습니다.
 
@@ -21,3 +21,6 @@ v0.1.1 변경사항
 
 
 v0.1.2: Service Worker 설치 후 즉시 활성화(skipWaiting), 기존 페이지 제어(clients.claim), 이전 앱 캐시만 정리, 버전별 JS/CSS 및 HTML 캐시 키, 재진입 시 업데이트 확인. 기존 저장소 키/암호화/패스키 설정 유지. 배포 후 온라인에서 홈 화면 앱을 열고 닫은 뒤 다시 실행. 앱 삭제 및 사이트 데이터 삭제 금지. PIN4는 가짜 데이터 테스트 전용.
+
+
+v0.1.3: 앱 이름 바로 아래 버전 표시, 기존 하단 버전 표시 제거. 잠금 화면에도 이름 아래 테스트 버전 표시. 저장 데이터, 인증, 백업, 패스키, manifest 및 보안 정책 변경 없음. 기존 4자리 암호 지원은 가짜 데이터 테스트용이며 실제 중요 정보 저장에는 권장하지 않습니다. JS 구문 및 ZIP 검사만 수행; iPhone 실기기 미검증.

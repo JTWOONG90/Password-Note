@@ -1,6 +1,6 @@
-const CACHE='password-note-v0.1.2';
-const SHELL='./index.html?v=012';
-const FILES=[SHELL,'./style.css?v=012','./app.js?v=012','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='password-note-v0.1.3';
+const SHELL='./index.html?v=013';
+const FILES=[SHELL,'./style.css?v=013','./app.js?v=013','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const scope=new URL(self.registration.scope);
 const absolute=f=>new URL(f,scope).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
