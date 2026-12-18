@@ -9,3 +9,6 @@
 .editor-input{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:end}.editor-input label{min-width:0}.panel .editor-input button.editor-paste{margin:0 0 4px;min-height:34px;white-space:nowrap}.field.with-delete{grid-template-columns:minmax(0,1fr) auto auto auto}.field button.history-delete{color:#a21b1b}@media(max-width:350px){.field.with-delete{gap:3px}.field.with-delete button{padding:3px 5px;min-width:34px}}
 
 .actions button.compact{font-size:11px;padding:3px 7px;min-height:30px;min-width:38px}.actions button.compact.danger{color:#a21b1b}.editor-input.with-toggle{grid-template-columns:minmax(0,1fr) auto auto}.password-change summary{font-size:17px;font-weight:600;cursor:pointer;padding:8px 0}.password-change[open] summary{margin-bottom:8px}
+
+/* Explicit label association and duplicate account titles. */
+.input-group{min-width:0}.duplicate-title{color:#dc2626;font-weight:600}.editor-input .input-group{min-width:0}.editor-input .input-group input,.editor-input .input-group textarea{display:block}
